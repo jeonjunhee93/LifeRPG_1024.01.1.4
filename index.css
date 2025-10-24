@@ -1,0 +1,21 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+.character-container {
+  position: relative;
+  display: inline-block;
+}
+.silhouette {
+  height: 400px;
+}
+.weapon-icon {
+  position: absolute;
+  top: 200px;
+  left: 150px;
+  width: 50px;
+}
+.quest-container {
+  margin-top: 20px;
+}
